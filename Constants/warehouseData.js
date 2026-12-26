@@ -1,10 +1,10 @@
 export const warehouseLocations = [
   {
     id: 1,
-    title: "Jamaica Branch",
-    address: "184-04 Hillside Ave, Jamaica, NY 11432, USA",
+    title: "Queens Branch",
+    address: "106-38 Guy R Brewer Blvd, Queens, NY, United States",
     mapUrl:
-      "https://maps.google.com/maps?q=184-04+Hillside+Ave,+Jamaica,+NY+11432&t=&z=13&ie=UTF8&iwloc=&output=embed",
+      "https://maps.google.com/maps?q=106-38+Guy+R+Brewer+Blvd,+Queens,+NY,+United+States&t=&z=14&ie=UTF8&iwloc=&output=embed",
   },
   // {
   //     id: 2,

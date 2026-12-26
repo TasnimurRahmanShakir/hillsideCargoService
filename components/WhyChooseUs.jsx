@@ -48,12 +48,13 @@ export default function WhyChooseUs({ itemsProps, title, image }) {
           transition={{ duration: 0.5 }}
           className="max-w-2xl mb-12"
         >
-          <span className="inline-block px-3.5 py-1 rounded-full bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
+          <span className="inline-block px-3.5 py-1 rounded-md bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
             The Hillside Advantage
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#162d59] tracking-tight">
             {sectionTitle}
           </h2>
+          <div className="w-16 h-1 bg-orange-500 mt-3 rounded-full" />
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
@@ -66,12 +67,12 @@ export default function WhyChooseUs({ itemsProps, title, image }) {
                 whileHover={{ y: -5 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className="group p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg hover:border-orange-300 transition-all duration-300"
+                className="group p-5 rounded-xl bg-slate-50/80 border border-slate-200 border-l-4 border-l-[#162d59] hover:bg-white hover:shadow-md hover:border-l-orange-500 transition-all duration-300"
               >
-                <div className="h-10 w-10 rounded-xl bg-[#162d59] text-orange-400 flex items-center justify-center mb-4 group-hover:bg-orange-500 group-hover:text-white transition-colors">
+                <div className="h-10 w-10 rounded-lg bg-[#162d59] text-orange-400 flex items-center justify-center mb-4 group-hover:bg-orange-500 group-hover:text-white transition-colors">
                   <Icon name="Done" className="h-6 w-6" />
                 </div>
-                <h3 className="text-lg font-bold text-slate-900 mb-1.5">
+                <h3 className="text-lg font-bold text-[#162d59] mb-1.5">
                   {item.title}
                 </h3>
                 <p className="text-sm text-slate-600 leading-relaxed">
@@ -88,7 +89,7 @@ export default function WhyChooseUs({ itemsProps, title, image }) {
             transition={{ duration: 0.6 }}
             className="lg:col-span-5"
           >
-            <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg">
+            <div className="relative rounded-2xl overflow-hidden border border-slate-200 shadow-md">
               <Image
                 src={sectionImage}
                 alt={sectionTitle}

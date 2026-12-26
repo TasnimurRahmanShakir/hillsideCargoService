@@ -21,29 +21,30 @@ export default function MobileNav() {
   return (
     <>
       {/* Bottom nav bar */}
-      <div className="fixed bottom-0 left-0 right-0 z-50 w-full bg-white border-t border-gray-200 shadow-[0_-4px_6px_-1px_rgba(0,0,0,0.05)] pb-safe">
-        <div className="flex items-center justify-around py-3 max-w-md mx-auto">
+      <div className="fixed bottom-0 left-0 right-0 z-50 w-full bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_12px_rgba(0,0,0,0.06)] pb-safe">
+        <div className="flex items-center justify-around py-2.5 max-w-md mx-auto px-2">
           <Link
             href="/"
-            className="flex flex-col items-center gap-1 text-gray-500 hover:text-orange-500 transition-colors"
+            className="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] gap-1 text-slate-500 hover:text-orange-500 active:scale-95 transition-all"
           >
-            <IoHomeOutline size={24} />
+            <IoHomeOutline size={22} />
             <span className="text-[10px] font-medium">Home</span>
           </Link>
 
           <Link
-            href="/"
-            className="flex flex-col items-center gap-1 text-gray-500 hover:text-orange-500 transition-colors"
+            href="/services"
+            className="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] gap-1 text-slate-500 hover:text-orange-500 active:scale-95 transition-all"
           >
-            <IoPersonOutline size={24} />
-            <span className="text-[10px] font-medium">Profile</span>
+            <IoPersonOutline size={22} />
+            <span className="text-[10px] font-medium">Services</span>
           </Link>
 
           {/* Floating Action Button (Hamburger) */}
-          <div className="relative -top-6">
+          <div className="relative -top-5">
             <button
               onClick={() => setMenuOpen(true)}
-              className="flex items-center justify-center w-14 h-14 bg-orange-500 rounded-full shadow-lg shadow-orange-200 hover:scale-105 transition-transform border-4 border-white"
+              aria-label="Open navigation menu"
+              className="flex items-center justify-center w-14 h-14 bg-orange-500 rounded-full shadow-lg shadow-orange-200 hover:scale-105 active:scale-95 transition-transform border-4 border-white"
             >
               <IoMenuOutline size={28} className="text-white" />
             </button>
@@ -51,10 +52,10 @@ export default function MobileNav() {
 
           <Link
             href="/cart"
-            className="relative flex flex-col items-center gap-1 text-gray-500 hover:text-orange-500 transition-colors cursor-pointer"
+            className="relative flex flex-col items-center justify-center min-w-[48px] min-h-[44px] gap-1 text-slate-500 hover:text-orange-500 active:scale-95 transition-all cursor-pointer"
           >
             <div className="relative">
-              <IoCartOutline size={26} />
+              <IoCartOutline size={24} />
               <span className="absolute -top-1 -right-2 w-4 h-4 flex items-center justify-center text-white text-[10px] font-bold bg-orange-500 rounded-full">
                 {cartCount}
               </span>
@@ -64,9 +65,9 @@ export default function MobileNav() {
 
           <a
             href="https://wa.me/+19296096538"
-            className="flex flex-col items-center gap-1 text-gray-500 hover:text-orange-500 transition-colors"
+            className="flex flex-col items-center justify-center min-w-[48px] min-h-[44px] gap-1 text-slate-500 hover:text-orange-500 active:scale-95 transition-all"
           >
-            <IoCallOutline size={24} />
+            <IoCallOutline size={22} />
             <span className="text-[10px] font-medium">Call</span>
           </a>
         </div>

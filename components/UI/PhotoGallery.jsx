@@ -13,7 +13,7 @@ export function PhotoGrid({ images, onImageClick, aspectRatio = "aspect-square",
                 <motion.div 
                     key={image.id}
                     layoutId={`card-${image.id}`}
-                    className={cn("relative cursor-pointer group overflow-hidden rounded-xl shadow-md bg-white", aspectRatio)}
+                    className={cn("relative cursor-pointer group overflow-hidden rounded-xl shadow-md bg-white border border-slate-200/80", aspectRatio)}
                     onClick={() => onImageClick(image.id)}
                     whileHover={{ scale: 1.02 }}
                     transition={{ duration: 0.2 }}

@@ -18,7 +18,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="bg-[#0b1528] relative z-10 text-slate-300 text-sm border-t-4 border-orange-500 pb-20 lg:pb-0">
+    <footer className="bg-[#0b1528] relative z-10 text-slate-200 text-sm border-t-4 border-orange-500 pb-20 lg:pb-0">
       {/* Main Footer Content */}
       <div className="container mx-auto px-4 sm:px-6 py-14">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
@@ -49,8 +49,8 @@ export default function Footer() {
                 <p className="font-semibold text-white">
                   Hillside Shipping Services
                 </p>
-                <p>184-04 Hillside Ave,</p>
-                <p>Jamaica, NY 11432</p>
+                <p>106-38 Guy R Brewer Blvd,</p>
+                <p>Queens, NY, United States</p>
               </div>
             </div>
           </div>
@@ -81,16 +81,10 @@ export default function Footer() {
               <ContactLabel icon={<FaEnvelope />} text="Email" />
               <div className="pl-1 mt-1 space-y-1">
                 <a
-                  href="mailto:info@hillsideshippingservices.com"
-                  className="block text-slate-300 hover:text-orange-400 transition-colors"
+                  href="mailto:info@tichillside.com"
+                  className="block text-slate-200 hover:text-orange-400 transition-colors"
                 >
-                  info@hillsideshippingservices.com
-                </a>
-                <a
-                  href="mailto:support@hillsideshippingservices.com"
-                  className="block text-slate-300 hover:text-orange-400 transition-colors"
-                >
-                  support@hillsideshippingservices.com
+                  info@tichillside.com
                 </a>
               </div>
             </div>
@@ -151,7 +145,7 @@ export default function Footer() {
       </div>
 
       {/* Copyright Bar */}
-      <div className="bg-[#070e1b] text-slate-400 py-5 border-t border-slate-800/80">
+      <div className="bg-[#060d1a] text-slate-300 py-5 border-t border-[#24427a]/60">
         <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
           <p>
             Copyright © 2026 • Hillside Shipping Services • All Rights Reserved

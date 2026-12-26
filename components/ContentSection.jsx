@@ -4,7 +4,7 @@ const ContentSection = ({ title, problems, solution }) => {
   return (
     <section className="w-full bg-white py-16 relative z-10">
       <div className="container mx-auto px-4 max-w-4xl text-center">
-        <h2 className="text-2xl md:text-3xl font-semibold mb-8 text-gray-800">
+        <h2 className="text-2xl md:text-3xl font-semibold mb-8 text-slate-800">
           {title}
         </h2>
 
@@ -21,7 +21,7 @@ const ContentSection = ({ title, problems, solution }) => {
           </div>
         )}
 
-        <p className="text-lg md:text-xl text-gray-600 leading-relaxed">
+        <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
           {solution}
         </p>
       </div>

@@ -32,15 +32,15 @@ export default function FAQ() {
   return (
     <section className="w-full relative z-10 bg-white border-t border-slate-200/70">
       <main className="container mx-auto py-18 px-4 md:max-w-[80%]">
-        <h1 className="md:text-center text-3xl font-bold text-slate-800">
-          FAQs
+        <h1 className="md:text-center text-3xl font-extrabold text-[#162d59]">
+          Frequently Asked Questions
         </h1>
-        <p className="md:text-center text-xl pt-2 pb-10 text-slate-600">
+        <p className="md:text-center text-lg pt-2 pb-10 text-slate-600">
           Need help? Check out our FAQs for quick, easy answers.
         </p>
 
         {/* FAQ Container */}
-        <div className="bg-slate-50 border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
+        <div className="bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden">
           {faqItems.map((item) => (
             <div
               key={item.id}
@@ -48,7 +48,7 @@ export default function FAQ() {
             >
               <button
                 onClick={() => handleFAQToggle(item.id)}
-                className="w-full flex justify-between items-center px-6 py-3 text-left hover:bg-slate-50 transition-all duration-300"
+                className="w-full flex justify-between items-center px-6 py-4 text-left hover:bg-slate-100/70 transition-all duration-300"
               >
                 <span className="font-semibold text-lg text-slate-800">
                   {item.question}

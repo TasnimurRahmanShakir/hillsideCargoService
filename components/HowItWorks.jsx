@@ -19,12 +19,13 @@ export default function HowItWorks({ items, title }) {
           transition={{ duration: 0.5 }}
           className="text-center max-w-2xl mx-auto mb-10 sm:mb-14"
         >
-          <span className="inline-block px-3.5 py-1 rounded-full bg-orange-100 border border-orange-200 text-orange-700 text-xs font-bold uppercase tracking-wider mb-3">
+          <span className="inline-block px-3.5 py-1 rounded-md bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
             Simple Process
           </span>
           <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#162d59] tracking-tight">
             {sectionTitle}
           </h2>
+          <div className="w-16 h-1 bg-orange-500 mx-auto mt-3 rounded-full" />
         </motion.div>
 
         <div
@@ -40,12 +41,12 @@ export default function HowItWorks({ items, title }) {
               whileHover={{ y: -6 }}
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: index * 0.1 }}
-              className="group relative bg-white border border-slate-200 rounded-2xl p-6 sm:p-8 flex flex-col items-start text-left h-full shadow-xs hover:shadow-xl hover:border-orange-300 transition-all duration-300"
+              className="group relative bg-white border border-slate-200 border-t-4 border-t-[#162d59] hover:border-t-orange-500 rounded-xl p-6 sm:p-8 flex flex-col items-start text-left h-full shadow-sm hover:shadow-md transition-all duration-300"
             >
-              <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-orange-50 text-orange-600 text-xs font-mono font-bold uppercase tracking-widest mb-4 group-hover:bg-orange-500 group-hover:text-white transition-colors">
+              <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-[#162d59] text-white text-xs font-mono font-bold uppercase tracking-widest mb-4 group-hover:bg-orange-500 transition-colors">
                 Step 0{index + 1}
               </span>
-              <WorksCard title={item.title} desc={item.desc} dark={false} />
+              <WorksCard title={item.title} desc={item.desc} />
             </motion.div>
           ))}
         </div>

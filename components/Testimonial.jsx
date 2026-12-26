@@ -36,10 +36,11 @@ export default function Testimonial() {
           transition={{ duration: 0.5 }}
           className="text-center max-w-2xl mx-auto mb-14"
         >
-          <span className="inline-block px-3.5 py-1 rounded-full bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
+          <span className="inline-block px-3.5 py-1 rounded-md bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
             Trusted Locally
           </span>
-          <SectionHeading title="Client Testimonials" className="mb-4" />
+          <SectionHeading title="Client Testimonials" className="mb-3 text-[#162d59]" />
+          <div className="w-16 h-1 bg-orange-500 mx-auto mb-4 rounded-full" />
           <p className="text-base md:text-lg text-slate-600">
             Hear from our happy clients about their experiences growing their
             businesses with us.
@@ -55,7 +56,7 @@ export default function Testimonial() {
               whileHover={{ y: -5 }}
               viewport={{ once: true, amount: 0.25 }}
               transition={{ duration: 0.5, delay: idx * 0.12 }}
-              className="bg-white rounded-2xl sm:rounded-3xl p-6 sm:p-8 md:p-10 flex flex-col justify-between text-left border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-orange-200 transition-all duration-300"
+              className="bg-white rounded-xl sm:rounded-2xl p-6 sm:p-8 flex flex-col justify-between text-left border border-slate-200 border-t-4 border-t-[#162d59] shadow-sm hover:shadow-md transition-all duration-300"
             >
               <div>
                 <FaQuoteLeft className="text-orange-500/30 text-3xl mb-4" />

@@ -2,9 +2,10 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import { motion } from "framer-motion";
 import { cn } from "@/lib/utils";
-import { IoCheckmarkCircle } from "react-icons/io5";
+import { IoCheckmarkCircle, IoArrowForward } from "react-icons/io5";
 
 export default function ServiceCard({
   id,
@@ -14,7 +15,7 @@ export default function ServiceCard({
   header = null,
 }) {
   return (
-    <section id={id} className="w-full px-4 py-6 scroll-mt-24 bg-slate-50">
+    <section id={id} className="w-full px-3 sm:px-4 py-5 sm:py-7 scroll-mt-24 bg-slate-50">
       <div className="container mx-auto">
         {header && (
           <motion.div
@@ -22,29 +23,29 @@ export default function ServiceCard({
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.5 }}
-            className="text-center max-w-2xl mx-auto pt-8 pb-10"
+            className="text-center max-w-2xl mx-auto pt-6 sm:pt-8 pb-8 sm:pb-10"
           >
-            <span className="inline-block px-3.5 py-1 rounded-full bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
+            <span className="inline-block px-3.5 py-1 rounded-md bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
               What We Offer
             </span>
-            <h1 className="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-[#162d59] tracking-tight">
               Our Services
             </h1>
+            <div className="w-16 h-1 bg-orange-500 mx-auto mt-3 rounded-full" />
           </motion.div>
         )}
 
-        {/* Modular Elevated Card with subtle fade-in */}
+        {/* Classic Corporate Editorial Card */}
         <motion.div
-          initial={{ opacity: 0, y: 24 }}
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          whileHover={{ y: -4 }}
-          viewport={{ once: true, amount: 0.15 }}
-          transition={{ duration: 0.5, ease: "easeOut" }}
-          className="bg-white rounded-2xl sm:rounded-3xl border border-slate-200/90 shadow-xs hover:shadow-xl hover:border-orange-200 transition-all duration-300 p-5 sm:p-8 md:p-10"
+          viewport={{ once: true, amount: 0.12 }}
+          transition={{ duration: 0.45, ease: "easeOut" }}
+          className="bg-white rounded-xl sm:rounded-2xl border border-slate-200 border-t-4 border-t-[#162d59] shadow-sm hover:shadow-lg transition-all duration-300 p-5 sm:p-8 md:p-10"
         >
           <div
             className={cn(
-              "flex flex-col md:flex-row gap-8 lg:gap-12 items-center justify-between",
+              "flex flex-col md:flex-row gap-6 sm:gap-8 lg:gap-12 items-center justify-between",
               align
             )}
           >
@@ -55,44 +56,57 @@ export default function ServiceCard({
                   key={item.id}
                   className="border-b border-slate-100 pb-6 last:border-0 last:pb-0"
                 >
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-blue-50 text-[#162d59] text-xs font-bold mb-3">
-                    Service 0{item.id}
+                  <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-[#162d59] text-white text-xs font-bold tracking-wider uppercase mb-3">
+                    <span className="text-orange-400">0{item.id}</span>
+                    <span>Service</span>
                   </div>
 
-                  <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[#162d59] tracking-tight mb-2">
+                  <h2 className="text-2xl sm:text-3xl font-extrabold text-[#162d59] tracking-tight leading-snug mb-2">
                     {item.title}
                   </h2>
 
-                  <p className="text-base md:text-lg text-slate-600 pb-4 leading-relaxed">
+                  <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed mb-5">
                     {item.desc}
                   </p>
 
-                  <ul className="space-y-2.5">
+                  <ul className="divide-y divide-slate-100 border-t border-slate-100">
                     {item.services.map((service) => (
                       <li
                         key={service.id}
-                        className="flex items-start gap-2.5 text-slate-700 text-sm md:text-base"
+                        className="flex items-start gap-3 py-3.5 first:pt-4"
                       >
                         <IoCheckmarkCircle
-                          className="text-orange-500 shrink-0 mt-1"
-                          size={18}
+                          className="text-orange-500 shrink-0 mt-0.5"
+                          size={20}
                         />
-                        <span>
-                          <span className="font-bold text-slate-900">
-                            {service.heading}:
-                          </span>{" "}
-                          {service.desc}
-                        </span>
+                        <div className="min-w-0">
+                          <h3 className="text-sm sm:text-base font-bold text-[#162d59] leading-snug">
+                            {service.heading}
+                          </h3>
+                          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-0.5">
+                            {service.desc}
+                          </p>
+                        </div>
                       </li>
                     ))}
                   </ul>
+
+                  <div className="pt-4">
+                    <Link
+                      href="/contact"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-orange-600 hover:text-[#162d59] transition-colors group/link"
+                    >
+                      Request a Quote
+                      <IoArrowForward className="group-hover/link:translate-x-1 transition-transform" />
+                    </Link>
+                  </div>
                 </div>
               ))}
             </div>
 
             {/* Visual Image */}
             <div className="w-full md:w-1/2">
-              <div className="relative rounded-2xl overflow-hidden border border-slate-200/80 shadow-sm aspect-[4/3] bg-slate-100 group">
+              <div className="relative rounded-xl overflow-hidden border border-slate-200 shadow-sm aspect-[16/10] sm:aspect-[4/3] bg-slate-100 group">
                 <Image
                   src={image}
                   alt={items[0].title}

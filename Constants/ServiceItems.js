@@ -2,7 +2,7 @@ export const deliveryCartonService = [
   {
     id: 1,
     title: "Shipping, Packing & Mailing Supplies",
-    desc: "Authorized multi-carrier shipping and complete packaging solutions under one roof:",
+    desc: "Authorized multi-carrier shipping and complete packaging solutions under one roof",
     services: [
       {
         id: 1,
@@ -27,7 +27,7 @@ export const designNotaryPassportService = [
   {
     id: 2,
     title: "Design, Passport & Online Notary Services",
-    desc: "Essential personal, legal, and creative services handled quickly and professionally:",
+    desc: "Essential personal, legal, and creative services handled quickly and professionally",
     services: [
       {
         id: 1,
@@ -52,7 +52,7 @@ export const printingBusinessService = [
   {
     id: 3,
     title: "Document Printing & Business Essentials",
-    desc: "Crisp, professional printing and finishing solutions for everyday business needs:",
+    desc: "Crisp, professional printing and finishing solutions for everyday business needs",
     services: [
       {
         id: 1,
@@ -82,7 +82,7 @@ export const graphicsApparelService = [
   {
     id: 4,
     title: "Banners, Specialty Graphics & Custom Apparel",
-    desc: "Standout visual branding, custom gifts, and personalized apparel:",
+    desc: "Standout visual branding, custom gifts, and personalized apparel",
     services: [
       {
         id: 1,
@@ -112,7 +112,7 @@ export const threePLService = [
   {
     id: 5,
     title: "3PL (Third-Party Logistics) Services",
-    desc: "Scale your business with our comprehensive 3PL solutions:",
+    desc: "Scale your business with our comprehensive 3PL solutions",
     services: [
       {
         id: 1,

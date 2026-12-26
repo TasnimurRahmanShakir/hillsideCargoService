@@ -86,7 +86,7 @@ export const sendEmail = async (
         subject: subject,
         html: htmlContent,
         replyTo: data.email ? String(data.email).trim() : undefined,
-        // to: "info@hillsideshippingservices.com", // Handled by API default, or can be passed here
+        // to: "info@tichillside.com", // Handled by API default, or can be passed here
       }),
     });
 

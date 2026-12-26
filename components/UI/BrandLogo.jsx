@@ -1,7 +1,7 @@
 import React from "react";
 import { cn } from "@/lib/utils";
 
-export default function BrandLogo({ variant = "light", className }) {
+export default function BrandLogo({ variant = "dark", className }) {
   const isDark = variant === "dark";
 
   return (
@@ -20,26 +20,26 @@ export default function BrandLogo({ variant = "light", className }) {
           width="40"
           height="40"
           rx="10"
-          fill={isDark ? "#0D9488" : "#0F172A"}
+          fill="#162d59"
         />
         {/* Hillside Curve */}
         <path
           d="M6 28C11 20 17 18 23 22C27 24.5 30.5 22 34 17"
-          stroke={isDark ? "#FFFFFF" : "#14B8A6"}
+          stroke={isDark ? "#FFFFFF" : "#f97316"}
           strokeWidth="2.8"
           strokeLinecap="round"
         />
         {/* Shipping Box / Upward Arrow */}
         <path
           d="M15 16L20 10L25 16"
-          stroke="#F59E0B"
+          stroke="#f97316"
           strokeWidth="2.8"
           strokeLinecap="round"
           strokeLinejoin="round"
         />
         <path
           d="M20 10V21"
-          stroke="#F59E0B"
+          stroke="#f97316"
           strokeWidth="2.8"
           strokeLinecap="round"
         />
@@ -49,7 +49,7 @@ export default function BrandLogo({ variant = "light", className }) {
         <span
           className={cn(
             "text-xl font-extrabold tracking-tight",
-            isDark ? "text-white" : "text-slate-900"
+            isDark ? "text-white" : "text-[#162d59]"
           )}
         >
           Hillside
@@ -57,7 +57,7 @@ export default function BrandLogo({ variant = "light", className }) {
         <span
           className={cn(
             "text-[10px] font-bold uppercase tracking-[0.2em] mt-0.5",
-            isDark ? "text-teal-400" : "text-teal-700"
+            isDark ? "text-orange-400" : "text-orange-500"
           )}
         >
           Shipping Services

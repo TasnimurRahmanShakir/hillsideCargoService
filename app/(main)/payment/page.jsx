@@ -52,8 +52,8 @@ export default function Payment() {
             <span className="font-semibold">Routing Number:</span> 021000089
           </p>
           <p>
-            <span className="font-semibold">Address.</span> 184-04 Hillside
-            Avenue ,Jamaica, Ny,11432
+            <span className="font-semibold">Address:</span> 106-38 Guy R Brewer
+            Blvd, Queens, NY, United States
           </p>
         </div>
       </div>

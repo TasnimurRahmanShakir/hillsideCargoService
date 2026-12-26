@@ -22,8 +22,9 @@
 ================================ */
 @layer base {
   :root {
-    --bg-one: rgb(255, 255, 255);
-    --bg-two: rgb(248, 250, 252);
+    color-scheme: light;
+    --bg-one: #ffffff;
+    --bg-two: #f8fafc;
     --foreground: #0f172a;
     --primary: #162d59;
     --secondary: #f97316;
@@ -36,12 +37,15 @@
   html {
     @apply scroll-smooth;
     scroll-padding-top: 5rem;
+    overflow-x: clip;
   }
 
   body {
     @apply transition-colors duration-300;
     font-feature-settings: "rlig" 1, "calt" 1;
     scroll-padding-top: 5rem;
+    overflow-x: clip;
+    -webkit-tap-highlight-color: rgba(249, 115, 22, 0.15);
     @apply antialiased w-full;
   }
 }
@@ -78,6 +82,10 @@
 
 
 
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
 @utility no-scrollbar {
   &::-webkit-scrollbar {
     display: none;
@@ -85,6 +93,10 @@
 
   -ms-overflow-style: none;
   scrollbar-width: none;
+}
+
+@utility pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
 }
 
 @utility no-scrollbar {
@@ -103,22 +115,22 @@
   }
 
   &::-webkit-scrollbar-track {
-    background: #fff;
+    background: #f8fafc;
     border-radius: 2px;
   }
 
   &::-webkit-scrollbar-thumb {
-    background: #fff;
+    background: #cbd5e1;
     border-radius: 2px;
   }
 
   &::-webkit-scrollbar-thumb:hover {
-    background: #fff;
+    background: #f97316;
   }
 
   /* Firefox */
   scrollbar-width: thin;
-  scrollbar-color: #fff #f1f1f1;
+  scrollbar-color: #cbd5e1 #f8fafc;
 }
 
 @layer utilities {

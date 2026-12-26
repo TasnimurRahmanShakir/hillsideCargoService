@@ -24,7 +24,7 @@ export default function GetStartedToday({
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.25 }}
           transition={{ duration: 0.55 }}
-          className="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-[#0b1528] via-[#162d59] to-[#0b1528] p-6 sm:p-10 md:p-14 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 shadow-xl border border-slate-800"
+          className="rounded-xl sm:rounded-2xl bg-[#162d59] border-l-4 border-l-orange-500 p-6 sm:p-10 md:p-12 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 shadow-lg"
         >
           <div className="text-white max-w-2xl text-center md:text-left">
             <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight mb-3">

@@ -14,7 +14,7 @@ export default function Services() {
   return (
     <section id="services" className="w-full bg-slate-50 relative z-10 pb-12">
       {/* Authorized Carriers Strip */}
-      <div className="w-full bg-white border-b border-slate-200 py-7 px-4">
+      <div className="w-full bg-white border-y border-slate-200 py-7 px-4">
         <div className="container mx-auto flex flex-wrap items-center justify-center gap-8 md:gap-14">
           <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-slate-500">
             Authorized Shipping Partners

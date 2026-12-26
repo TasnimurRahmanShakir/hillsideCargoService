@@ -138,8 +138,8 @@ export default function ContactPage() {
                 Head Office
               </h3>
               <p className="font-medium">Hillside Shipping Services</p>
-              <p>184-04 Hillside Ave,</p>
-              <p>Jamaica, NY 11432</p>
+              <p>106-38 Guy R Brewer Blvd,</p>
+              <p>Queens, NY, United States</p>
             </div>
 
             {/* Call Us */}
@@ -162,19 +162,10 @@ export default function ContactPage() {
                 <div className="flex items-center gap-2 text-blue-500 font-medium">
                   <Mail className="w-5 h-5" />
                   <a
-                    href="mailto:info@hillsideshippingservices.com"
+                    href="mailto:info@tichillside.com"
                     className="hover:underline"
                   >
-                    info@hillsideshippingservices.com
-                  </a>
-                </div>
-                <div className="flex items-center gap-2 text-blue-500 font-medium">
-                  <Mail className="w-5 h-5" />
-                  <a
-                    href="mailto:support@hillsideshippingservices.com"
-                    className="hover:underline"
-                  >
-                    support@hillsideshippingservices.com
+                    info@tichillside.com
                   </a>
                 </div>
               </div>

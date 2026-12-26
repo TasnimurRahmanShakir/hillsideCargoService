@@ -21,12 +21,12 @@ export default function Navbar() {
   return (
     <>
       {/* Top Utility Bar */}
-      <div className="hidden md:block bg-[#0f1d3a] text-slate-200 text-xs border-b border-slate-800/60">
+      <div className="hidden md:block bg-[#162d59] text-slate-100 text-xs border-b border-slate-800/30">
         <div className="container mx-auto px-4 sm:px-6 h-9 flex items-center justify-between">
           <div className="flex items-center gap-5">
             <span className="inline-flex items-center gap-1.5">
               <IoLocationOutline className="text-orange-400" size={14} />
-              184-04 Hillside Ave, Jamaica, NY 11432
+              106-38 Guy R Brewer Blvd, Queens, NY, United States
             </span>
             <span className="inline-flex items-center gap-1.5">
               <IoTimeOutline className="text-orange-400" size={14} />
@@ -48,7 +48,10 @@ export default function Navbar() {
         <div className="container mx-auto sm:px-6 px-3">
           <div className="flex justify-between items-center h-16 sm:h-20">
             {/* 1. BRAND LOGO */}
-            <Link href="/" className="flex items-center shrink-0">
+            <Link
+              href="/"
+              className="flex items-center shrink-0"
+            >
               <Image
                 src="/logo.png"
                 alt="Hillside Shipping Services"
