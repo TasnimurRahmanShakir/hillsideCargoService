@@ -17,6 +17,7 @@ import {
   FaPinterestP,
 } from "react-icons/fa";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer() {
   // Common class for links to ensure consistency
@@ -38,40 +39,61 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
           {/* Column 1: Contact Us */}
           <div className="space-y-6">
-            <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2">
-              Contact Us
-            </h3>
+            <Link href="/" className="inline-block">
+              <Image
+                src="/logo.png"
+                alt="Hillside Shipping Services - Veylora Cargo Services LLC"
+                width={220}
+                height={48}
+                className="h-12 w-auto object-contain"
+              />
+            </Link>
+            <div>
+              <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2">
+                Contact Us
+              </h3>
+            </div>
 
             {/* Address */}
             <div>
               <ContactLabel icon={<FaHome />} text="Address" />
               <div className="pl-1 mt-2 leading-relaxed">
-                <p className="font-medium text-gray-800">Pakphire LLC</p>
-                <p>Jamaica Branch</p>
-                <p>Building Number: 184 -04 Hillside Avenue,</p>
-                <p>City :- Jamaica, State :- NY, Post code :- 11432</p>
+                <p className="font-medium text-gray-800">
+                  Hillside Shipping Services (Veylora Cargo Services LLC)
+                </p>
+                <p>184-04 Hillside Ave,</p>
+                <p>Jamaica, NY 11432</p>
               </div>
             </div>
 
             {/* Hotline */}
             <Link
-              href="https://wa.me/+17036091602"
+              href="https://wa.me/+19296096538"
               target="_blank"
               rel="noopener noreferrer"
             >
               <ContactLabel icon={<FaPhoneAlt />} text="Hotline" />
-              <p className="pl-1 mt-1">+1 703 609 1602</p>
+              <p className="pl-1 mt-1">+1 929-609-6538</p>
             </Link>
 
             {/* Email */}
-            <Link
-              href="https://mail.google.com/mail/?view=cm&fs=1&to=info@pakphire.com&su=Collaboration%20Opportunity"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <div>
               <ContactLabel icon={<FaEnvelope />} text="Email" />
-              <p className="pl-1 mt-1">info@pakphire.com</p>
-            </Link>
+              <div className="pl-1 mt-1 space-y-1">
+                <a
+                  href="mailto:info@veyloracargoservices.com"
+                  className="block hover:text-primary transition-colors"
+                >
+                  info@veyloracargoservices.com
+                </a>
+                <a
+                  href="mailto:support@veyloracargoservices.com"
+                  className="block hover:text-primary transition-colors"
+                >
+                  support@veyloracargoservices.com
+                </a>
+              </div>
+            </div>
 
             {/* Open Time */}
             <div>
@@ -146,7 +168,7 @@ export default function Footer() {
       {/* Copyright Bar */}
       <div className="bg-[#111] text-[#999] py-6 border-t border-gray-800">
         <div className="container mx-auto px-4 text-center space-y-2">
-          <p>Copyright © 2025 • Pakphire LLC • All Rights Reserved</p>
+          <p>Copyright © 2026 • Hillside Shipping Services | Veylora Cargo Services LLC • All Rights Reserved</p>
           <p>
             Website Design, Development & SEO Consulting Services by{" "}
             <a href="#" className="text-[#007bff] hover:underline">

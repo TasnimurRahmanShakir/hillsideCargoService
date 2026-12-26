@@ -16,9 +16,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "Pakphire | Logistics and Fulfillment Services",
+  title: "Hillside Shipping Services | Veylora Cargo Services LLC",
   description:
-    "Your trusted partner for Amazon FBA Prep, FBM, WFS, and 3PL services.",
+    "Authorized FedEx, UPS & DHL Shipping, Packing & Mailing Supplies, Passport & Online Notary Services, Design, Printing, Custom Apparel, and 3PL Warehouse Support.",
   icons: {
     icon: "/metaLogo.png",
   },

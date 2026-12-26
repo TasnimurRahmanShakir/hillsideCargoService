@@ -8,8 +8,8 @@ import {
 } from "react-icons/io5";
 import { NAV_LINKS } from "@/Constants/NavItems";
 import MobileNav from "./MobileNav";
-import Image from "next/image";
 import Link from "next/link";
+import Image from "next/image";
 import { useCartData } from "@/lib/hooks/useCartData";
 
 export default function Navbar() {
@@ -22,25 +22,15 @@ export default function Navbar() {
       <nav className="sticky top-0 z-50 w-full bg-white/95 backdrop-blur-md border-b border-gray-100 shadow-sm font-sans">
         <div className="container mx-auto sm:px-6">
           <div className="flex justify-between items-center h-20">
-            {/* 1. LOGO */}
-            <div className="flex items-center cursor-pointer">
-              <Link href="/">
-                {/* Desktop Logo */}
+            {/* 1. BRAND LOGO */}
+            <div className="flex items-center cursor-pointer px-2 sm:px-0">
+              <Link href="/" className="flex items-center">
                 <Image
                   src="/logo.png"
-                  alt="PakPhire Logo"
-                  width={150}
-                  height={50}
-                  className="hidden sm:block h-12 w-auto object-contain"
-                  priority
-                />
-                {/* Mobile Logo */}
-                <Image
-                  src="/metaLogo.png"
-                  alt="PakPhire Logo"
-                  width={150}
-                  height={50}
-                  className="block sm:hidden h-12 w-auto object-contain"
+                  alt="Hillside Shipping Services - Veylora Cargo Services LLC"
+                  width={220}
+                  height={48}
+                  className="h-10 sm:h-12 w-auto object-contain"
                   priority
                 />
               </Link>

@@ -1,18 +1,10 @@
 export const serviceMetadata = {
-    "amazon-fba-fbm": {
-        title: "Amazon FBA Prep & FBM Services | Pakphire",
-        description: "Expert Amazon FBA prep, FBM support, labeling, polybagging, and logistics services. Scale your Amazon business with Pakphire.",
-    },
-    "wfs-service": {
-        title: "WFS Prep Service | Guaranteed Walmart Compliance | Pakphire",
-        description: "Stop WFS rejections & fees. Pakphire provides expert Walmart Fulfillment Service prep, packaging, & shipping. Get a seamless, scalable solution. Free quote!",
-    },
     "courier-delivery": {
-        title: "Courier & Delivery Services | Pakphire",
-        description: "Reliable courier and delivery services for your business needs.",
+        title: "Courier & Delivery Services | Hillside Shipping Services - Veylora Cargo Services",
+        description: "Authorized FedEx, UPS, and DHL courier and delivery services, packing supplies, and reliable shipping solutions.",
     },
     "warehouse-support": {
-        title: "Warehouse Support Services | Pakphire",
-        description: "Comprehensive warehouse support including storage, pick & pack, and returns management.",
+        title: "Warehouse Support Services | Hillside Shipping Services - Veylora Cargo Services",
+        description: "Comprehensive 3PL and warehouse support including storage, pick & pack, and returns management.",
     },
 };

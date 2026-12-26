@@ -1,21 +1,20 @@
 import React from "react";
-import Image from "next/image";
 import SectionHeading from "./UI/SectionHeading";
 
 const items = [
   {
     id: 1,
     message:
-      "Since partnering with Pakphire, our fulfillment process has been flawless. Their team is professional, reliable, and truly understands the needs of Amazon sellers.",
-    image: "/logo.jpg",
+      "Hillside Shipping Services (Veylora Cargo Services) handles all our FedEx, UPS, and DHL shipments plus our business cards and marketing prints. Fast, reliable, and always professional.",
+    image: "/logo.png",
     name: "Sarah Jenkins",
     title: "CEO, Jenkins Enterprises",
   },
   {
     id: 2,
     message:
-      "Their 3PL services have allowed us to scale our business without the headaches of managing logistics. Highly recommend their dedicated support team!",
-    image: "/logo.jpg",
+      "From online notary and passport services to 3PL warehouse support, their team takes care of everything under one roof. Highly recommend their dedicated support!",
+    image: "/logo.png",
     name: "Mark Thompson",
     title: "Operations Lead, ScaleUp Inc.",
   },
@@ -50,13 +49,12 @@ export default function Testimonial() {
 
               <div className="flex flex-col items-center gap-3">
                 <div className="p-[3px] rounded-full bg-linear-to-tr from-cyan-400 via-blue-500 to-purple-500 shadow-sm">
-                  <Image
-                    src={item.image}
-                    alt={item.name}
-                    width={48}
-                    height={48}
-                    className="rounded-full bg-white h-16 w-16 object-cover border-2 border-white"
-                  />
+                  <div className="rounded-full bg-white h-16 w-16 flex items-center justify-center border-2 border-white text-gray-800 font-bold text-lg">
+                    {item.name
+                      .split(" ")
+                      .map((n) => n[0])
+                      .join("")}
+                  </div>
                 </div>
 
                 <div>
