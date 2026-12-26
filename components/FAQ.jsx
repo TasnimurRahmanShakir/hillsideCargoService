@@ -30,7 +30,7 @@ export default function FAQ() {
   };
 
   return (
-    <section className="w-full relative z-10 bg-[#e3ebf5]">
+    <section className="w-full relative z-10 bg-white border-t border-slate-200/70">
       <main className="container mx-auto py-18 px-4 md:max-w-[80%]">
         <h1 className="md:text-center text-3xl font-bold text-slate-800">
           FAQs
@@ -40,7 +40,7 @@ export default function FAQ() {
         </p>
 
         {/* FAQ Container */}
-        <div className="bg-white border border-slate-200 rounded-xl shadow-sm overflow-hidden">
+        <div className="bg-slate-50 border border-slate-200 rounded-2xl shadow-xs overflow-hidden">
           {faqItems.map((item) => (
             <div
               key={item.id}

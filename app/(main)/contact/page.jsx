@@ -137,7 +137,7 @@ export default function ContactPage() {
               <h3 className="text-xl font-semibold text-gray-900">
                 Head Office
               </h3>
-              <p className="font-medium">Veylora Cargo Services LLC</p>
+              <p className="font-medium">Hillside Shipping Services</p>
               <p>184-04 Hillside Ave,</p>
               <p>Jamaica, NY 11432</p>
             </div>
@@ -162,19 +162,19 @@ export default function ContactPage() {
                 <div className="flex items-center gap-2 text-blue-500 font-medium">
                   <Mail className="w-5 h-5" />
                   <a
-                    href="mailto:info@veyloracargoservices.com"
+                    href="mailto:info@hillsideshippingservices.com"
                     className="hover:underline"
                   >
-                    info@veyloracargoservices.com
+                    info@hillsideshippingservices.com
                   </a>
                 </div>
                 <div className="flex items-center gap-2 text-blue-500 font-medium">
                   <Mail className="w-5 h-5" />
                   <a
-                    href="mailto:support@veyloracargoservices.com"
+                    href="mailto:support@hillsideshippingservices.com"
                     className="hover:underline"
                   >
-                    support@veyloracargoservices.com
+                    support@hillsideshippingservices.com
                   </a>
                 </div>
               </div>

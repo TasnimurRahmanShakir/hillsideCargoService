@@ -54,7 +54,7 @@ export const sendEmail = async (
           <tr>
             <td style="padding: 24px 28px 20px; border-bottom: 1px solid #e2e8f0;">
               <p style="margin: 0 0 6px; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: #0d9488;">
-                Veylora Cargo Services
+                Hillside Shipping Services
               </p>
               <h2 style="margin: 0; font-size: 18px; font-weight: 600; line-height: 1.3; color: #0f172a;">
                 ${escapeHtml(subject)}
@@ -86,7 +86,7 @@ export const sendEmail = async (
         subject: subject,
         html: htmlContent,
         replyTo: data.email ? String(data.email).trim() : undefined,
-        // to: "info@veyloracargoservices.com", // Handled by API default, or can be passed here
+        // to: "info@hillsideshippingservices.com", // Handled by API default, or can be passed here
       }),
     });
 

@@ -1,31 +1,49 @@
+"use client";
+
 import React from "react";
 import Link from "next/link";
+import { motion } from "framer-motion";
 
-export default function GetStartedToday({ title, desc, buttonText, buttonLink }) {
+export default function GetStartedToday({
+  title,
+  desc,
+  buttonText,
+  buttonLink,
+}) {
   const sectionTitle = title || "Get Started Today!";
-  const sectionDesc = desc || "Ready to take your Amazon business to the next level? Let us handle the logistics so you can focus on growing your brand. Contact us today for a free consultation or quote!";
+  const sectionDesc =
+    desc ||
+    "Ready to take your business to the next level? Let us handle the logistics so you can focus on growing your brand. Contact us today for a free consultation or quote!";
   const btnText = buttonText || "Contact Us";
 
   return (
-    <section className="w-full relative z-10 bg-primary py-16">
-      <div className="container mx-auto px-4 flex flex-col md:flex-row items-center justify-center gap-8">
-        <div className="text-white max-w-3xl md:text-left md:w-3/4 w-full">
-          <h2 className="text-2xl md:text-3xl font-serif mb-4">
-            {sectionTitle}
-          </h2>
-          <p className="text-lg md:text-xl opacity-95 ">
-            {sectionDesc}
-          </p>
-        </div>
+    <section className="w-full relative z-10 bg-white py-12 px-4">
+      <div className="container mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.25 }}
+          transition={{ duration: 0.55 }}
+          className="rounded-2xl sm:rounded-3xl bg-gradient-to-r from-[#0b1528] via-[#162d59] to-[#0b1528] p-6 sm:p-10 md:p-14 flex flex-col md:flex-row items-center justify-between gap-6 sm:gap-8 shadow-xl border border-slate-800"
+        >
+          <div className="text-white max-w-2xl text-center md:text-left">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight mb-3">
+              {sectionTitle}
+            </h2>
+            <p className="text-sm sm:text-base md:text-lg text-slate-100 leading-relaxed">
+              {sectionDesc}
+            </p>
+          </div>
 
-        {/* Right Side: Button */}
-        <div className="shrink-0 md:w-1/4 w-full">
-          <Link href={buttonLink || "/contact"}>
-            <button className="bg-[#333333] hover:scale-105 text-white text-lg font-semibold py-3 px-10 rounded-full transition-all duration-300 cursor-pointer">
+          <div className="shrink-0 w-full sm:w-auto">
+            <Link
+              href={buttonLink || "/contact"}
+              className="w-full sm:w-auto inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white text-base md:text-lg font-bold py-3.5 px-9 rounded-xl transition-all duration-200 shadow-lg shadow-orange-500/25 hover:-translate-y-0.5"
+            >
               {btnText}
-            </button>
-          </Link>
-        </div>
+            </Link>
+          </div>
+        </motion.div>
       </div>
     </section>
   );

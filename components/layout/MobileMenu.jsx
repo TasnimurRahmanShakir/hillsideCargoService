@@ -51,13 +51,13 @@ export default function MobileMenu({ open, close }) {
         )}
       >
         {/* Header */}
-        <div className="flex items-center justify-between px-4 py-3 border-b border-gray-200 bg-white text-gray-900">
+        <div className="flex items-center justify-between px-4 py-3 border-b border-slate-200 bg-white text-slate-900">
           <Image
             src="/logo.png"
             alt="Hillside Shipping Services"
-            width={170}
-            height={38}
-            className="h-9 w-auto object-contain"
+            width={180}
+            height={30}
+            className="h-8 w-auto object-contain"
           />
           <button
             onClick={close}

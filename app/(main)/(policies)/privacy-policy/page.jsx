@@ -6,8 +6,7 @@ const PrivacyPolicy = () => {
   return (
     <PolicyLayout title="Privacy Policy" lastUpdated="30.11.2025">
       <p className="mb-6">
-        veyloracargoservices.com (Hillside Shipping Services / Veylora Cargo
-        Services LLC, “we”, “us”, “our”) provides shipping, packing &amp;
+        hillsideshippingservices.com (Hillside Shipping Services, “we”, “us”, “our”) provides shipping, packing &amp;
         mailing supplies, print &amp; design, passport &amp; online notary, and
         3PL warehouse support services. We are committed to protecting your
         privacy. This policy explains what information we collect and how we use

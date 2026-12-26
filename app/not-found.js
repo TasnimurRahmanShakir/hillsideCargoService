@@ -1,73 +1,70 @@
-'use client' 
+"use client";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { IoArrowBack, IoHome } from "react-icons/io5";
 
 export default function NotFound() {
-    const pathname = usePathname(); 
+  const pathname = usePathname();
 
-    // 4. Dynamic Logic
-    let title = "Page Not Found";
-    let description = "The page you are looking for might have been moved or deleted.";
+  let title = "Page Not Found";
+  let description =
+    "The page you are looking for might have been moved or deleted.";
 
-    if (pathname.includes("/services/")) {
-        title = "Service Not Found";
-        description = "We could not find the specific service details you requested. Please check the URL or view our available services.";
-    }
+  if (pathname.includes("/services/")) {
+    title = "Service Not Found";
+    description =
+      "We could not find the specific service details you requested. Please check the URL or view our available services.";
+  }
 
+  return (
+    <div className="min-h-screen flex flex-col items-center justify-center bg-slate-50 text-center px-4 font-sans">
+      {/* Brand Name */}
+      <div className="mb-8">
+        <Link href="/">
+          <span className="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            Hillside <span className="text-orange-500">Shipping Services</span>
+          </span>
+        </Link>
+      </div>
 
-    return (
-        <div className="min-h-screen flex flex-col items-center justify-center bg-white text-center px-4 font-sans">
-
-            {/* Brand Name */}
-            <div className="mb-8">
-                <Link href="/">
-                    <span className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-900">
-                        Veylora <span className="text-orange-500">Cargo Services</span>
-                    </span>
-                </Link>
-            </div>
-
-            {/* Visual Error */}
-            <div className="relative mb-4">
-                <h1 className="text-[10rem] font-black text-[#e3ebf5] leading-none select-none">
-                    404
-                </h1>
-                <div className="absolute -bottom-3  flex flex-col items-center justify-center">
-                    {/* 5. Render Dynamic Title */}
-                    <h2 className="text-3xl md:text-4xl pt-10 font-bold text-blue-900 drop-shadow-sm">
-                        {title}
-                    </h2>
-                </div>
-            </div>
-
-            {/* 6. Render Dynamic Description */}
-            <p className="text-gray-500 max-w-md mx-auto mb-10 text-lg leading-relaxed">
-                {description}
-            </p>
-
-            {/* Buttons */}
-            <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
-                <button
-                    onClick={() => window.history.back()}
-                    className="flex items-center justify-center gap-2 px-8 py-3 rounded-full border border-gray-200 text-gray-600 font-semibold hover:bg-gray-50 transition-all"
-                >
-                    <IoArrowBack size={18} />
-                    Go Back
-                </button>
-
-                <Link
-                    href="/"
-                    className="flex items-center justify-center gap-2 px-8 py-3 rounded-full bg-orange-500 text-white font-bold shadow-lg shadow-orange-200 hover:bg-orange-600 transition-all"
-                >
-                    <IoHome size={18} />
-                    Back to Home
-                </Link>
-            </div>
-
-            {/* Footer Line */}
-            <div className="fixed bottom-0 w-full h-1 bg-linear-to-r from-blue-900 via-red-600 to-orange-500"></div>
+      {/* Visual Error */}
+      <div className="relative mb-4">
+        <h1 className="text-[10rem] font-black text-slate-200 leading-none select-none">
+          404
+        </h1>
+        <div className="absolute inset-0 flex flex-col items-center justify-center">
+          <h2 className="text-3xl md:text-4xl font-bold text-slate-900">
+            {title}
+          </h2>
         </div>
-    );
+      </div>
+
+      <p className="text-slate-600 max-w-md mx-auto mb-10 text-lg leading-relaxed">
+        {description}
+      </p>
+
+      {/* Buttons */}
+      <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
+        <button
+          onClick={() => window.history.back()}
+          className="flex items-center justify-center gap-2 px-8 py-3 rounded-xl border border-slate-300 bg-white text-slate-700 font-semibold hover:bg-slate-100 transition-all"
+        >
+          <IoArrowBack size={18} />
+          Go Back
+        </button>
+
+        <Link
+          href="/"
+          className="flex items-center justify-center gap-2 px-8 py-3 rounded-xl bg-[#162d59] text-white font-bold shadow-lg shadow-blue-950/20 hover:bg-[#0f2042] transition-all"
+        >
+          <IoHome size={18} />
+          Back to Home
+        </Link>
+      </div>
+
+      {/* Footer Line */}
+      <div className="fixed bottom-0 w-full h-1.5 bg-gradient-to-r from-[#0f1d3a] via-[#162d59] to-orange-500"></div>
+    </div>
+  );
 }

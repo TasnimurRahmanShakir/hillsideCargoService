@@ -43,7 +43,7 @@ export const products = [
   {
     id: 5,
     title:
-      "Veylora Cargo Services Bubble Office Mailers & Padded Shipping Envelopes Businesses in Bulk",
+      "Hillside Shipping Services Bubble Office Mailers & Padded Shipping Envelopes Businesses in Bulk",
     price: 14.99,
     image: "/product/bubble-office-mailers.png", // Placeholder
     isSale: true,

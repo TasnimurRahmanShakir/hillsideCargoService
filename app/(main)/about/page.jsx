@@ -3,9 +3,9 @@ import Image from "next/image";
 import Button from "@/components/UI/Button";
 
 export const metadata = {
-  title: "About Us | Hillside Shipping Services - Veylora Cargo Services LLC",
+  title: "About Us | Hillside Shipping Services",
   description:
-    "About Hillside Shipping Services & Veylora Cargo Services LLC — FedEx, UPS & DHL shipping, packing supplies, print & design, passport & online notary, and 3PL warehouse support.",
+    "About Hillside Shipping Services — FedEx, UPS & DHL shipping, packing supplies, print & design, passport & online notary, and 3PL warehouse support.",
 };
 
 export default function AboutUs() {
@@ -34,7 +34,7 @@ export default function AboutUs() {
         <h1 className="text-3xl font-bold mb-4 text-center">About Us</h1>
         <p className="text-lg text-clip">
           <span className="font-semibold">
-            Hillside Shipping Services (Veylora Cargo Services LLC)
+            Hillside Shipping Services
           </span>{" "}
           is your trusted one-stop shipping, printing, business, and 3PL
           logistics center in Jamaica, NY. Our mission is simple: help

@@ -1,96 +1,96 @@
 "use client";
 import React from "react";
-
 import ContactLabel from "../UI/ContactLabel";
-import SocialIcon from "../UI/SocialIcon";
-
-import {
-  FaHome,
-  FaPhoneAlt,
-  FaEnvelope,
-  FaClock,
-  FaFacebookF,
-  FaWhatsapp,
-  FaYoutube,
-  FaTwitter,
-  FaInstagram,
-  FaPinterestP,
-} from "react-icons/fa";
+import { FaHome, FaPhoneAlt, FaEnvelope, FaClock } from "react-icons/fa";
 import Link from "next/link";
 import Image from "next/image";
 
 export default function Footer() {
-  // Common class for links to ensure consistency
   const linkHoverClasses =
-    "block transition-all duration-300 hover:text-primary hover:translate-x-2";
+    "block transition-all duration-200 text-slate-300 hover:text-orange-400 hover:translate-x-1";
 
   const footerLinks = [
-    { title: "About us", link: "/about" },
+    { title: "About Us", link: "/about" },
     { title: "Privacy Policy", link: "/privacy-policy" },
     { title: "Terms & Conditions", link: "/terms-conditions" },
-    { title: "Refund and Returns Policy", link: "/refund-return-policy" },
-    { title: "Reviews and Testimonials", link: "/#testimonials" },
+    { title: "Refund & Returns Policy", link: "/refund-return-policy" },
+    { title: "Reviews & Testimonials", link: "/#testimonials" },
   ];
 
   return (
-    <footer className="bg-[#f9f9f9] relative z-10 text-gray-600 text-sm">
+    <footer className="bg-[#0b1528] relative z-10 text-slate-300 text-sm border-t-4 border-orange-500 pb-20 lg:pb-0">
       {/* Main Footer Content */}
-      <div className="container mx-auto px-4 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-          {/* Column 1: Contact Us */}
-          <div className="space-y-6">
-            <Link href="/" className="inline-block">
+      <div className="container mx-auto px-4 sm:px-6 py-14">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
+          {/* Column 1: Brand & Contact */}
+          <div className="space-y-5">
+            <Link
+              href="/"
+              className="inline-block bg-white px-4 py-2.5 rounded-xl shadow-xs"
+            >
               <Image
                 src="/logo.png"
-                alt="Hillside Shipping Services - Veylora Cargo Services LLC"
-                width={220}
-                height={48}
-                className="h-12 w-auto object-contain"
+                alt="Hillside Shipping Services"
+                width={200}
+                height={33}
+                className="h-9 w-auto object-contain"
               />
             </Link>
-            <div>
-              <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2">
-                Contact Us
-              </h3>
-            </div>
+
+            <p className="text-slate-400 text-sm leading-relaxed">
+              Your one-stop authorized shipping, print, notary, and 3PL
+              warehouse hub in Jamaica, NY.
+            </p>
 
             {/* Address */}
-            <div>
+            <div className="pt-1">
               <ContactLabel icon={<FaHome />} text="Address" />
-              <div className="pl-1 mt-2 leading-relaxed">
-                <p className="font-medium text-gray-800">
-                  Hillside Shipping Services (Veylora Cargo Services LLC)
+              <div className="pl-1 mt-1.5 leading-relaxed text-slate-300">
+                <p className="font-semibold text-white">
+                  Hillside Shipping Services
                 </p>
                 <p>184-04 Hillside Ave,</p>
                 <p>Jamaica, NY 11432</p>
               </div>
             </div>
+          </div>
+
+          {/* Column 2: Direct Contact */}
+          <div className="space-y-5">
+            <h3 className="text-white font-bold uppercase tracking-wider text-xs relative inline-block after:content-[''] after:block after:w-8 after:h-0.5 after:bg-orange-500 after:mt-2">
+              Direct Contact
+            </h3>
 
             {/* Hotline */}
-            <Link
-              href="https://wa.me/+19296096538"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <ContactLabel icon={<FaPhoneAlt />} text="Hotline" />
-              <p className="pl-1 mt-1">+1 929-609-6538</p>
-            </Link>
+            <div>
+              <Link
+                href="https://wa.me/+19296096538"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group block"
+              >
+                <ContactLabel icon={<FaPhoneAlt />} text="Hotline" />
+                <p className="pl-1 mt-1 text-slate-300 group-hover:text-orange-400 transition-colors">
+                  +1 929-609-6538
+                </p>
+              </Link>
+            </div>
 
             {/* Email */}
             <div>
               <ContactLabel icon={<FaEnvelope />} text="Email" />
               <div className="pl-1 mt-1 space-y-1">
                 <a
-                  href="mailto:info@veyloracargoservices.com"
-                  className="block hover:text-primary transition-colors"
+                  href="mailto:info@hillsideshippingservices.com"
+                  className="block text-slate-300 hover:text-orange-400 transition-colors"
                 >
-                  info@veyloracargoservices.com
+                  info@hillsideshippingservices.com
                 </a>
                 <a
-                  href="mailto:support@veyloracargoservices.com"
-                  className="block hover:text-primary transition-colors"
+                  href="mailto:support@hillsideshippingservices.com"
+                  className="block text-slate-300 hover:text-orange-400 transition-colors"
                 >
-                  support@veyloracargoservices.com
+                  support@hillsideshippingservices.com
                 </a>
               </div>
             </div>
@@ -98,63 +98,48 @@ export default function Footer() {
             {/* Open Time */}
             <div>
               <ContactLabel icon={<FaClock />} text="Open Time" />
-              <p className="pl-1 mt-1">Sunday – Saturday (9AM – 9 PM)</p>
+              <p className="pl-1 mt-1 text-slate-300">
+                Sunday – Saturday (9AM – 9 PM)
+              </p>
+            </div>
+          </div>
+
+          {/* Column 3: Payment & Branch */}
+          <div className="space-y-6">
+            <div>
+              <h3 className="text-white font-bold uppercase tracking-wider text-xs relative inline-block after:content-[''] after:block after:w-8 after:h-0.5 after:bg-orange-500 after:mt-2 mb-4">
+                Payment Details
+              </h3>
+              <Link href="/payment" className={linkHoverClasses}>
+                USA Bank Details
+              </Link>
             </div>
 
-            {/* Social Media Icons */}
-            {/* <div className="flex flex-wrap gap-2 pt-2">
-              <SocialIcon color="bg-[#3b5998]" icon={<FaFacebookF />} />
-              <SocialIcon color="bg-[#25D366]" icon={<FaWhatsapp />} />
-              <SocialIcon color="bg-[#FF0000]" icon={<FaYoutube />} />
-              <SocialIcon color="bg-[#1DA1F2]" icon={<FaTwitter />} />
-              <SocialIcon color="bg-[#C13584]" icon={<FaInstagram />} />
-              <SocialIcon color="bg-[#E60023]" icon={<FaPinterestP />} />
-            </div> */}
-          </div>
-
-          {/* Column 2: Payment Details */}
-          <div>
-            <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2 mb-6">
-              Payment Details
-            </h3>
-            {/* Applied hover effect here */}
-            <Link
-              href="/payment"
-              className={`cursor-pointer ${linkHoverClasses}`}
-            >
-              USA Bank Details
-            </Link>
-          </div>
-
-          {/* Column 3: Our Stores */}
-          <div>
-            <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2 mb-6">
-              Our Stores
-            </h3>
-            <ul className="space-y-3">
-              {["Jamaica Branch"].map((item) => (
-                <li key={item}>
-                  {/* Applied hover effect here */}
+            <div>
+              <h3 className="text-white font-bold uppercase tracking-wider text-xs relative inline-block after:content-[''] after:block after:w-8 after:h-0.5 after:bg-orange-500 after:mt-2 mb-4">
+                Our Stores
+              </h3>
+              <ul className="space-y-2.5">
+                <li>
                   <Link
-                    href="services/warehouse-support#jamaica-1"
+                    href="/services/warehouse-support#jamaica-1"
                     className={linkHoverClasses}
                   >
-                    {item}
+                    Jamaica Branch
                   </Link>
                 </li>
-              ))}
-            </ul>
+              </ul>
+            </div>
           </div>
 
           {/* Column 4: Useful Links */}
           <div>
-            <h3 className="text-gray-900 font-bold uppercase tracking-wide relative inline-block after:content-[''] after:block after:w-10 after:h-0.5 after:bg-primary after:mt-2 mb-6">
+            <h3 className="text-white font-bold uppercase tracking-wider text-xs relative inline-block after:content-[''] after:block after:w-8 after:h-0.5 after:bg-orange-500 after:mt-2 mb-5">
               Useful Links
             </h3>
             <ul className="space-y-3">
               {footerLinks.map((item) => (
                 <li key={item.title}>
-                  {/* Applied hover effect here */}
                   <Link href={item.link} className={linkHoverClasses}>
                     {item.title}
                   </Link>
@@ -166,12 +151,14 @@ export default function Footer() {
       </div>
 
       {/* Copyright Bar */}
-      <div className="bg-[#111] text-[#999] py-6 border-t border-gray-800">
-        <div className="container mx-auto px-4 text-center space-y-2">
-          <p>Copyright © 2026 • Hillside Shipping Services | Veylora Cargo Services LLC • All Rights Reserved</p>
+      <div className="bg-[#070e1b] text-slate-400 py-5 border-t border-slate-800/80">
+        <div className="container mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs">
+          <p>
+            Copyright © 2026 • Hillside Shipping Services • All Rights Reserved
+          </p>
           <p>
             Website Design, Development & SEO Consulting Services by{" "}
-            <a href="#" className="text-[#007bff] hover:underline">
+            <a href="#" className="text-orange-400 hover:underline font-medium">
               Jolforing
             </a>
           </p>

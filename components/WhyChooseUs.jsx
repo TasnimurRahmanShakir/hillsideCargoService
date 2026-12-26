@@ -1,5 +1,8 @@
+"use client";
+
 import React from "react";
 import Image from "next/image";
+import { motion } from "framer-motion";
 import Icon from "./UI/Icons";
 
 const items = [
@@ -36,28 +39,56 @@ export default function WhyChooseUs({ itemsProps, title, image }) {
   const sectionImage = image || "/images/whyChooseUs.png";
 
   return (
-    <section className="bg-white relative z-10 pb-18">
-      <div className="container mx-auto lg:px-28 px-4">
-        <h1 className="text-3xl py-18">{sectionTitle}</h1>
+    <section className="bg-white relative z-10 py-14 sm:py-20">
+      <div className="container mx-auto px-4 sm:px-6">
+        <motion.div
+          initial={{ opacity: 0, y: 16 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: 0.5 }}
+          className="max-w-2xl mb-12"
+        >
+          <span className="inline-block px-3.5 py-1 rounded-full bg-orange-50 border border-orange-200 text-orange-600 text-xs font-bold uppercase tracking-wider mb-3">
+            The Hillside Advantage
+          </span>
+          <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#162d59] tracking-tight">
+            {sectionTitle}
+          </h2>
+        </motion.div>
 
-        <div className="flex flex-col md:flex-row gap-10 items-start justify-between">
-          <div className="w-full md:w-1/2 space-y-2">
-            {data.map((item) => (
-              <div key={item.id} className="flex gap-3 items-center">
-                <Icon
-                  name="Done"
-                  className="text-primary h-12 w-12 border-4 p-px font-semibold border-primary rounded-full shrink-0 "
-                />
-                <div>
-                  <h2 className="text-xl ">{item.title}</h2>
-                  <p className="text-lg text-gray-600 pb-3">{item.desc}</p>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {data.map((item, idx) => (
+              <motion.div
+                key={item.id}
+                initial={{ opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                whileHover={{ y: -5 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: idx * 0.08 }}
+                className="group p-5 rounded-2xl bg-slate-50 border border-slate-200/80 hover:bg-white hover:shadow-lg hover:border-orange-300 transition-all duration-300"
+              >
+                <div className="h-10 w-10 rounded-xl bg-[#162d59] text-orange-400 flex items-center justify-center mb-4 group-hover:bg-orange-500 group-hover:text-white transition-colors">
+                  <Icon name="Done" className="h-6 w-6" />
                 </div>
-              </div>
+                <h3 className="text-lg font-bold text-slate-900 mb-1.5">
+                  {item.title}
+                </h3>
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  {item.desc}
+                </p>
+              </motion.div>
             ))}
           </div>
 
-          <div className="w-full md:w-1/2 md:top-24">
-            <div className="relative rounded-xl overflow-hidden">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.97 }}
+            whileInView={{ opacity: 1, scale: 1 }}
+            viewport={{ once: true, amount: 0.2 }}
+            transition={{ duration: 0.6 }}
+            className="lg:col-span-5"
+          >
+            <div className="relative rounded-3xl overflow-hidden border border-slate-200 shadow-lg">
               <Image
                 src={sectionImage}
                 alt={sectionTitle}
@@ -66,7 +97,7 @@ export default function WhyChooseUs({ itemsProps, title, image }) {
                 className="w-full h-auto object-cover"
               />
             </div>
-          </div>
+          </motion.div>
         </div>
       </div>
     </section>

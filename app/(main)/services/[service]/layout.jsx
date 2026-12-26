@@ -12,7 +12,7 @@ export async function generateMetadata({ params }) {
   }
 
   return {
-    title: "Veylora Cargo Services",
+    title: "Hillside Shipping Services",
     description: "Logistics and Fulfillment Services",
   };
 }

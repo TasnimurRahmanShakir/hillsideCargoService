@@ -15,12 +15,12 @@ const Button = ({
     "inline-flex items-center justify-center font-semibold rounded-lg transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed";
 
   const variants = {
-    primary: "bg-[#1e388c] text-white hover:bg-[#152a6d] focus:ring-[#1e388c]",
+    primary: "bg-[#162d59] text-white hover:bg-[#0f2042] focus:ring-[#162d59]",
     secondary:
       "bg-orange-500 text-white hover:bg-orange-600 focus:ring-orange-500",
     outline:
-      "border-2 border-[#1e388c] text-[#1e388c] hover:bg-[#1e388c] hover:text-white focus:ring-[#1e388c]",
-    ghost: "bg-transparent text-gray-700 hover:bg-gray-100 focus:ring-gray-200",
+      "border-2 border-[#162d59] text-[#162d59] hover:bg-[#162d59] hover:text-white focus:ring-[#162d59]",
+    ghost: "bg-transparent text-slate-700 hover:bg-slate-100 focus:ring-slate-200",
   };
 
   const sizes = {
