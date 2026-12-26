@@ -13,7 +13,7 @@ export function PhotoGrid({ images, onImageClick, aspectRatio = "aspect-square",
                 <motion.div 
                     key={image.id}
                     layoutId={`card-${image.id}`}
-                    className={cn("relative cursor-pointer group overflow-hidden rounded-xl shadow-md bg-white border border-slate-200/80", aspectRatio)}
+                    className={cn("relative cursor-pointer group overflow-hidden rounded-xl shadow-sm hover:shadow-xl bg-white border border-slate-200 border-t-4 border-t-[#162d59] hover:border-t-orange-500 transition-all duration-300", aspectRatio)}
                     onClick={() => onImageClick(image.id)}
                     whileHover={{ scale: 1.02 }}
                     transition={{ duration: 0.2 }}
@@ -27,8 +27,10 @@ export function PhotoGrid({ images, onImageClick, aspectRatio = "aspect-square",
                         loading="lazy"
                     />
                     {/* Overlay */}
-                    <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors duration-300 flex items-center justify-center">
-                        <FaSearchPlus className="text-white opacity-0 group-hover:opacity-100 transform scale-50 group-hover:scale-100 transition-all duration-300 text-3xl" />
+                    <div className="absolute inset-0 bg-[#0f1d3a]/0 group-hover:bg-[#0f1d3a]/55 transition-colors duration-300 flex items-center justify-center">
+                        <div className="h-12 w-12 rounded-full bg-orange-500 text-white flex items-center justify-center opacity-0 group-hover:opacity-100 transform scale-50 group-hover:scale-100 transition-all duration-300 shadow-lg">
+                            <FaSearchPlus className="text-lg" />
+                        </div>
                     </div>
                 </motion.div>
             ))}

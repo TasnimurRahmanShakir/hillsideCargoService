@@ -1,9 +1,21 @@
 "use client";
 
 import React from "react";
-import WorksCard from "./UI/WorksCard";
 import { howItWorks } from "@/Constants/HowItWorks";
 import { motion } from "framer-motion";
+import {
+  IoChatbubbleEllipsesOutline,
+  IoCubeOutline,
+  IoPaperPlaneOutline,
+  IoHeadsetOutline,
+} from "react-icons/io5";
+
+const stepIcons = [
+  IoChatbubbleEllipsesOutline,
+  IoCubeOutline,
+  IoPaperPlaneOutline,
+  IoHeadsetOutline,
+];
 
 export default function HowItWorks({ items, title }) {
   const data = items || howItWorks;
@@ -29,26 +41,41 @@ export default function HowItWorks({ items, title }) {
         </motion.div>
 
         <div
-          className={`grid grid-cols-1 ${
-            data.length === 3 ? "md:grid-cols-3" : "md:grid-cols-2"
-          } gap-5 sm:gap-6 lg:gap-8 w-full`}
+          className={`grid grid-cols-1 sm:grid-cols-2 ${
+            data.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"
+          } gap-5 lg:gap-6 w-full`}
         >
-          {data.map((item, index) => (
-            <motion.div
-              key={item.id}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              whileHover={{ y: -6 }}
-              viewport={{ once: true, amount: 0.2 }}
-              transition={{ duration: 0.45, delay: index * 0.1 }}
-              className="group relative bg-white border border-slate-200 border-t-4 border-t-[#162d59] hover:border-t-orange-500 rounded-xl p-6 sm:p-8 flex flex-col items-start text-left h-full shadow-sm hover:shadow-md transition-all duration-300"
-            >
-              <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-[#162d59] text-white text-xs font-mono font-bold uppercase tracking-widest mb-4 group-hover:bg-orange-500 transition-colors">
-                Step 0{index + 1}
-              </span>
-              <WorksCard title={item.title} desc={item.desc} />
-            </motion.div>
-          ))}
+          {data.map((item, index) => {
+            const StepIcon = stepIcons[index % stepIcons.length];
+            return (
+              <motion.div
+                key={item.id}
+                initial={{ opacity: 0, y: 24 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                whileHover={{ y: -4 }}
+                viewport={{ once: true, amount: 0.2 }}
+                transition={{ duration: 0.45, delay: index * 0.08 }}
+                className="group relative bg-white border border-slate-200 border-t-4 border-t-[#162d59] hover:border-t-orange-500 rounded-xl p-6 flex flex-col items-start text-left h-full shadow-sm hover:shadow-md transition-all duration-300"
+              >
+                <div className="flex items-center justify-between w-full mb-5">
+                  <div className="h-11 w-11 rounded-lg bg-blue-50 border border-blue-100 text-[#162d59] flex items-center justify-center group-hover:bg-orange-500 group-hover:border-orange-500 group-hover:text-white transition-colors">
+                    <StepIcon size={22} />
+                  </div>
+                  <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-slate-100 text-[#162d59] text-xs font-mono font-bold uppercase tracking-wider group-hover:bg-orange-50 group-hover:text-orange-600 transition-colors">
+                    Step 0{index + 1}
+                  </span>
+                </div>
+
+                <h3 className="text-lg sm:text-xl font-bold mb-2 tracking-tight text-[#162d59]">
+                  {item.title}
+                </h3>
+
+                <p className="text-sm text-slate-600 leading-relaxed">
+                  {item.desc}
+                </p>
+              </motion.div>
+            );
+          })}
         </div>
       </div>
     </section>

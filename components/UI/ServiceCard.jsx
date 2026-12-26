@@ -35,58 +35,53 @@ export default function ServiceCard({
           </motion.div>
         )}
 
-        {/* Classic Corporate Editorial Card */}
+        {/* Classic Corporate Editorial Card (Dark Text Half + Clean Light Image Half) */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.12 }}
           transition={{ duration: 0.45, ease: "easeOut" }}
-          className="bg-white rounded-xl sm:rounded-2xl border border-slate-200 border-t-4 border-t-[#162d59] shadow-sm hover:shadow-lg transition-all duration-300 p-5 sm:p-8 md:p-10"
+          className="bg-white rounded-xl sm:rounded-2xl border border-slate-200 border-t-4 border-t-[#162d59] hover:border-t-orange-500 shadow-sm hover:shadow-lg transition-all duration-300 overflow-hidden"
         >
           <div
             className={cn(
-              "flex flex-col md:flex-row gap-6 sm:gap-8 lg:gap-12 items-center justify-between",
+              "flex flex-col md:flex-row items-stretch",
               align
             )}
           >
-            {/* Text Content */}
-            <div className="w-full md:w-1/2 space-y-6">
+            {/* Dark Brand Navy Text Half */}
+            <div className="w-full md:w-1/2 bg-[#0f1d3a] text-white p-6 sm:p-8 md:p-10 flex flex-col justify-center space-y-6">
               {items.map((item) => (
                 <div
                   key={item.id}
-                  className="border-b border-slate-100 pb-6 last:border-0 last:pb-0"
+                  className="border-b border-slate-800 pb-6 last:border-0 last:pb-0"
                 >
-                  <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-[#162d59] text-white text-xs font-bold tracking-wider uppercase mb-3">
+                  <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-[#162d59] border border-slate-700/80 text-white text-xs font-bold tracking-wider uppercase mb-3">
                     <span className="text-orange-400">0{item.id}</span>
                     <span>Service</span>
                   </div>
 
-                  <h2 className="text-2xl sm:text-3xl font-extrabold text-[#162d59] tracking-tight leading-snug mb-2">
+                  <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug mb-2">
                     {item.title}
                   </h2>
 
-                  <p className="text-sm sm:text-base text-slate-600 font-medium leading-relaxed mb-5">
+                  <p className="text-sm sm:text-base text-slate-300 font-medium leading-relaxed mb-5">
                     {item.desc}
                   </p>
 
-                  <ul className="divide-y divide-slate-100 border-t border-slate-100">
+                  <ul className="divide-y divide-slate-800/80 border-t border-slate-800">
                     {item.services.map((service) => (
                       <li
                         key={service.id}
-                        className="flex items-start gap-3 py-3.5 first:pt-4"
+                        className="flex items-center gap-3 py-3 first:pt-3.5"
                       >
                         <IoCheckmarkCircle
-                          className="text-orange-500 shrink-0 mt-0.5"
+                          className="text-orange-400 shrink-0"
                           size={20}
                         />
-                        <div className="min-w-0">
-                          <h3 className="text-sm sm:text-base font-bold text-[#162d59] leading-snug">
-                            {service.heading}
-                          </h3>
-                          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-0.5">
-                            {service.desc}
-                          </p>
-                        </div>
+                        <span className="text-sm sm:text-[15px] font-semibold text-slate-100 leading-snug">
+                          {service.heading}
+                        </span>
                       </li>
                     ))}
                   </ul>
@@ -94,7 +89,7 @@ export default function ServiceCard({
                   <div className="pt-4">
                     <Link
                       href="/contact"
-                      className="inline-flex items-center gap-1.5 text-sm font-bold text-orange-600 hover:text-[#162d59] transition-colors group/link"
+                      className="inline-flex items-center gap-1.5 text-sm font-bold text-orange-400 hover:text-orange-300 transition-colors group/link"
                     >
                       Request a Quote
                       <IoArrowForward className="group-hover/link:translate-x-1 transition-transform" />
@@ -104,9 +99,9 @@ export default function ServiceCard({
               ))}
             </div>
 
-            {/* Visual Image */}
-            <div className="w-full md:w-1/2">
-              <div className="relative rounded-xl overflow-hidden border border-slate-200 shadow-sm aspect-[16/10] sm:aspect-[4/3] bg-slate-100 group">
+            {/* Clean Light Visual Image Half */}
+            <div className="w-full md:w-1/2 bg-white p-5 sm:p-8 md:p-10 flex items-center justify-center">
+              <div className="relative w-full rounded-xl overflow-hidden border border-slate-200 shadow-sm aspect-[16/10] sm:aspect-[4/3] bg-slate-100 group">
                 <Image
                   src={image}
                   alt={items[0].title}

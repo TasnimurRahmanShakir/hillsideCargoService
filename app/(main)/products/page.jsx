@@ -85,7 +85,7 @@ export default function ProductListingPage() {
 
 function ProductCard({ product }) {
   return (
-    <div className="group relative bg-white border border-gray-100 rounded-xl overflow-hidden hover:shadow-lg transition-shadow duration-300 flex flex-col">
+    <div className="group relative bg-white border border-slate-200 border-t-4 border-t-[#162d59] hover:border-t-orange-500 rounded-xl overflow-hidden shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col">
       {/* Image Container */}
       <Link
         href={`/products/${product.id}`}
@@ -106,37 +106,28 @@ function ProductCard({ product }) {
         )}
       </Link>
 
-      {/* Content */}
-      <div className="p-4 flex flex-col grow">
+      {/* Content (Dark Brand Navy Bottom) */}
+      <div className="p-4 flex flex-col grow bg-[#0f1d3a] border-t border-slate-800/40">
         <Link href={`/products/${product.id}`} className="block">
           <h3
-            className="text-gray-900 font-medium text-sm md:text-base truncate mb-1 hover:text-primary transition-colors"
+            className="text-white font-medium text-sm md:text-base truncate mb-1 hover:text-orange-400 transition-colors"
             title={product.title}
           >
             {product.title}
           </h3>
         </Link>
-        <p className="text-gray-900 font-bold text-lg mb-4">
+        <p className="text-orange-400 font-bold text-lg mb-4">
           From ${product.price.toFixed(2)}
         </p>
 
-        {/* Quick Add Button */}
+        {/* View Details Button (Always Visible) */}
         <div className="mt-auto">
-          {/* Desktop: Hidden by default, visible on hover */}
           <Link
             href={`/products/${product.id}`}
-            className="hidden md:flex w-full items-center justify-center bg-primary text-white font-semibold py-2.5 rounded-lg opacity-0 translate-y-2 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 hover:bg-primary/90 shadow-md"
-          >
-            View Details
-          </Link>
-
-          {/* Mobile: Always visible (Cart Icon) */}
-          <Link
-            href={`/products/${product.id}`}
-            className="md:hidden w-full flex items-center justify-center bg-primary text-white font-semibold py-2 rounded-lg hover:bg-primary/90 transition-colors shadow-sm"
+            className="w-full flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white font-semibold py-2.5 rounded-lg transition-colors shadow-sm"
           >
             <FaEye size={16} className="mr-2" />
-            Details
+            View Details
           </Link>
         </div>
       </div>

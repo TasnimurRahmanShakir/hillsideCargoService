@@ -14,7 +14,7 @@ const HeroSection = ({
       {/* Background Image */}
       <div className="absolute inset-0 w-full h-full">
         <Image
-          src={image || "/images/heroBackgroundImage.webp"}
+          src={image || "/images/hero-bg-modern.jpg"}
           alt={title || "Hillside Shipping Services"}
           fill
           sizes="100vw"

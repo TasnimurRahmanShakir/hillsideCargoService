@@ -36,7 +36,7 @@ const items = [
 export default function WhyChooseUs({ itemsProps, title, image }) {
   const data = itemsProps || items;
   const sectionTitle = title || "Why Choose Us?";
-  const sectionImage = image || "/images/whyChooseUs.png";
+  const sectionImage = image || "/images/why-choose-us-modern.jpg";
 
   return (
     <section className="bg-white relative z-10 py-14 sm:py-20">

@@ -43,38 +43,38 @@ export default function Services() {
         id="shipping-supplies"
         items={deliveryCartonService}
         align="md:flex-row"
-        image="/images/ServiceThree.jpg"
+        image="/images/service-shipping-supplies.jpg"
         header={true}
       />
       <ServiceCard
         id="design-notary"
         items={designNotaryPassportService}
         align="md:flex-row-reverse"
-        image="/images/design-notary-passport.jpg"
+        image="/images/service-design-notary.jpg"
       />
       <ServiceCard
         id="printing-business"
         items={printingBusinessService}
         align="md:flex-row"
-        image="/images/printing-business.jpg"
+        image="/images/service-printing-business.jpg"
       />
       <ServiceCard
         id="graphics-apparel"
         items={graphicsApparelService}
         align="md:flex-row-reverse"
-        image="/images/graphics-apparel.jpg"
+        image="/images/service-graphics-apparel.jpg"
       />
       <ServiceCard
         id="3pl-services"
         items={threePLService}
         align="md:flex-row"
-        image="/images/ServiceFour.png"
+        image="/images/service-3pl-logistics.jpg"
       />
       <ServiceCard
         id="warehouse-support-summary"
         items={warehouseSupportService}
         align="md:flex-row-reverse"
-        image="/images/ServiceFive.jpg"
+        image="/images/service-warehouse-support.jpg"
       />
     </section>
   );
